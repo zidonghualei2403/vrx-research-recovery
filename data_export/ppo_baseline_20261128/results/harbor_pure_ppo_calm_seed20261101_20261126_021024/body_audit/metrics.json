@@ -1,0 +1,86 @@
+{
+  "csv": "/home/hzh/Documents/Codex/2026-11-14/new-chat/ppo_baseline_20261125/results/harbor_pure_ppo_calm_seed20261101_20261126_021024/six_vessel_driver.csv",
+  "six_vessels_valid": true,
+  "sample_counts": {
+    "wamv_1": 1802,
+    "wamv_2": 1802,
+    "wamv_3": 1802,
+    "wamv_4": 1802,
+    "wamv_5": 1802,
+    "wamv_6": 1802
+  },
+  "arrival_count": 0,
+  "residence_count": 0,
+  "arrival_times_s": {
+    "wamv_1": NaN,
+    "wamv_2": NaN,
+    "wamv_3": NaN,
+    "wamv_4": NaN
+  },
+  "residence_times_s": {
+    "wamv_1": NaN,
+    "wamv_2": NaN,
+    "wamv_3": NaN,
+    "wamv_4": NaN
+  },
+  "fleet_completion_s": NaN,
+  "run_duration_s": 180.09999990463257,
+  "static_rectangles": [
+    [
+      [
+        -11.0,
+        13.0
+      ],
+      [
+        7.0,
+        3.0
+      ]
+    ],
+    [
+      [
+        12.0,
+        -13.0
+      ],
+      [
+        7.0,
+        3.0
+      ]
+    ]
+  ],
+  "vessel_overlap_frames": 0,
+  "wall_overlap_frames": 0,
+  "minimum_vessel_clearance_m": 7.3271087403257695,
+  "minimum_wall_clearance_m": 15.040111033152332,
+  "distant_stalls_20s": [
+    {
+      "vessel": "wamv_1",
+      "start_time": 1795630284.775,
+      "end_time": 1795630304.774,
+      "displacement_m": 0.9825069974305587,
+      "goal_distance_m": 105.432
+    },
+    {
+      "vessel": "wamv_2",
+      "start_time": 1795630283.875,
+      "end_time": 1795630303.375,
+      "displacement_m": 0.9408554618005894,
+      "goal_distance_m": 105.899
+    },
+    {
+      "vessel": "wamv_3",
+      "start_time": 1795630346.475,
+      "end_time": 1795630366.474,
+      "displacement_m": 0.9992962523696373,
+      "goal_distance_m": 80.196
+    },
+    {
+      "vessel": "wamv_4",
+      "start_time": 1795630294.274,
+      "end_time": 1795630314.274,
+      "displacement_m": 0.9970982900396529,
+      "goal_distance_m": 96.61
+    }
+  ],
+  "fleet_time_limit_s": 180.0,
+  "passed": false
+}

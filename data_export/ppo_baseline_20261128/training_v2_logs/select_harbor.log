@@ -1,0 +1,45 @@
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.4.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "/home/hzh/Documents/Codex/2026-11-14/new-chat/ppo_baseline_20261125/select_ppo_v2.py", line 9, in <module>
+    from stable_baselines3 import PPO
+  File "/home/hzh/Documents/Codex/2026-08-13/hao/central_six_recovery_env/lib/python3.12/site-packages/stable_baselines3/__init__.py", line 3, in <module>
+    from stable_baselines3.a2c import A2C
+  File "/home/hzh/Documents/Codex/2026-08-13/hao/central_six_recovery_env/lib/python3.12/site-packages/stable_baselines3/a2c/__init__.py", line 1, in <module>
+    from stable_baselines3.a2c.a2c import A2C
+  File "/home/hzh/Documents/Codex/2026-08-13/hao/central_six_recovery_env/lib/python3.12/site-packages/stable_baselines3/a2c/a2c.py", line 8, in <module>
+    from stable_baselines3.common.on_policy_algorithm import OnPolicyAlgorithm
+  File "/home/hzh/Documents/Codex/2026-08-13/hao/central_six_recovery_env/lib/python3.12/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 10, in <module>
+    from stable_baselines3.common.base_class import BaseAlgorithm
+  File "/home/hzh/Documents/Codex/2026-08-13/hao/central_six_recovery_env/lib/python3.12/site-packages/stable_baselines3/common/base_class.py", line 19, in <module>
+    from stable_baselines3.common.env_util import is_wrapped
+  File "/home/hzh/Documents/Codex/2026-08-13/hao/central_six_recovery_env/lib/python3.12/site-packages/stable_baselines3/common/env_util.py", line 7, in <module>
+    from stable_baselines3.common.atari_wrappers import AtariWrapper
+  File "/home/hzh/Documents/Codex/2026-08-13/hao/central_six_recovery_env/lib/python3.12/site-packages/stable_baselines3/common/atari_wrappers.py", line 10, in <module>
+    import cv2
+Traceback (most recent call last):
+  File "/home/hzh/Documents/Codex/2026-08-13/hao/central_six_recovery_env/lib/python3.12/site-packages/numpy/core/_multiarray_umath.py", line 46, in __getattr__
+    raise ImportError(msg)
+ImportError: 
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.4.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+
+{'checkpoint': 'ppo_1503520_steps.zip', 'training_steps': 1503520, 'safe_rate': 0.0, 'success_rate': 0.0, 'safe_success_rate': 0.0, 'mean_success_time_s': inf}
+{'checkpoint': 'ppo_2003520_steps.zip', 'training_steps': 2003520, 'safe_rate': 0.0, 'success_rate': 0.0, 'safe_success_rate': 0.0, 'mean_success_time_s': inf}
+{'checkpoint': 'ppo_2503520_steps.zip', 'training_steps': 2503520, 'safe_rate': 0.0, 'success_rate': 0.0, 'safe_success_rate': 0.0, 'mean_success_time_s': inf}
+{'checkpoint': 'latest.zip', 'training_steps': 3002368, 'safe_rate': 0.0, 'success_rate': 0.0, 'safe_success_rate': 0.0, 'mean_success_time_s': inf}
+No PPO checkpoint safely completed any validation episode; improve training before VRX testing

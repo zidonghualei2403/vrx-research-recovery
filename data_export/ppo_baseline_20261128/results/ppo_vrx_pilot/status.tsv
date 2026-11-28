@@ -1,0 +1,3 @@
+scenario	sea_state	seed	repeat	status	run_dir	started_at	finished_at
+central	calm	20262501	1	VALID	/home/hzh/Documents/Codex/2026-11-14/new-chat/ppo_baseline_20261125/results/six_wamv_calm_csd_safe_pure_ppo_central_seed20262501_20261125_225857	2026-11-25T22:58:57+08:00	2026-11-25T23:04:48+08:00
+harbor	calm	20262501	1	VALID	/home/hzh/Documents/Codex/2026-11-14/new-chat/ppo_baseline_20261125/results/harbor_pure_ppo_calm_seed20262501_20261125_230454	2026-11-25T23:04:54+08:00	2026-11-25T23:09:04+08:00

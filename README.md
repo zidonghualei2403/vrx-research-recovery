@@ -11,6 +11,7 @@
 3. 需要摘取数据：`data_export/calm_500_runs.csv` 包含平静海域四种基线各 100 次、锁定 V6 100 次的逐次指标；对应的轨迹、图状态、场景和审计文件见 [平静海况 500 组原始数据](data_export/calm_500_raw_20261117/README.md)。中等海况和已完成的强海况实验见 [750 组轨迹与指标快照](data_export/vrx_completed_20261116/README.md)。`data_summary/` 是较早的验证汇总，不能代替这些逐次数据。
    后续补齐的强海况、14 组中等海况单独复验，以及六艇 V7 的五方法配对实验见 [2026-11-17 数据快照](data_export/vrx_completed_20261117/README.md)。
 4. 需要自行绘图：平静海况按 `data_export/calm_500_runs.csv` 的 `method` 分组计算指标；新快照的逐次轨迹见其 `manifest.csv` 和压缩的 `six_vessel_driver.csv.gz`。本仓库不提供新生成的图。
+5. 2026-11-25 至 28 日的独立纯 PPO 探索性训练、128 组 VRX 实验与六艇 Risk-Star/Conditional CSD 30 组复验见 [PPO 与六艇复验数据](data_export/ppo_baseline_20261128/README.md)。PPO 第一版批次未完成预定规模，第二版训练未通过独立验证；不要将其当作已完成的正式 PPO 对比结果。
 
 ## 重要边界
 

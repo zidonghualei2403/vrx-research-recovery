@@ -1,0 +1,6 @@
+checkpoint,training_steps,safe_rate,success_rate,safe_success_rate,mean_success_time_s
+ppo_1017408_steps.zip,1017408,0.0,0.0,0.0,inf
+ppo_1517408_steps.zip,1517408,0.0,0.0,0.0,inf
+ppo_2017408_steps.zip,2017408,0.0,0.0,0.0,inf
+ppo_2517408_steps.zip,2517408,0.0,0.0,0.0,inf
+latest.zip,3003392,0.0,0.0,0.0,inf

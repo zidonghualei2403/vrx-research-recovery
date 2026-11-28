@@ -1,0 +1,71 @@
+{
+  "run_dir": "/home/hzh/Documents/Codex/2026-08-13/hao/vrx_central_sac_v7_unified_ws_v1/results/six_wamv_medium_wind_wave_csd_safe_risk_star_central_seed20261101_20261125_234404",
+  "csv": "/home/hzh/Documents/Codex/2026-08-13/hao/vrx_central_sac_v7_unified_ws_v1/results/six_wamv_medium_wind_wave_csd_safe_risk_star_central_seed20261101_20261125_234404/six_vessel_driver.csv",
+  "valid": true,
+  "start_tolerance_m": 4.0,
+  "maximum_allowed_step_m": 2.0,
+  "minimum_samples_per_vessel": 60,
+  "vessels": {
+    "wamv_1": {
+      "samples": 1183,
+      "initial_x": 45.772,
+      "initial_y": -0.225,
+      "expected_x": 45.77,
+      "expected_y": -0.22,
+      "start_error_m": 0.005385164807132777,
+      "maximum_step_m": 0.1848377667036689,
+      "steps_over_limit": 0
+    },
+    "wamv_2": {
+      "samples": 1183,
+      "initial_x": 23.076,
+      "initial_y": 39.711,
+      "expected_x": 23.08,
+      "expected_y": 39.72,
+      "start_error_m": 0.009848857801795516,
+      "maximum_step_m": 0.23667699507979084,
+      "steps_over_limit": 0
+    },
+    "wamv_3": {
+      "samples": 1183,
+      "initial_x": -22.697,
+      "initial_y": 39.932,
+      "expected_x": -22.7,
+      "expected_y": 39.94,
+      "start_error_m": 0.00854400374531342,
+      "maximum_step_m": 0.17195929750961236,
+      "steps_over_limit": 0
+    },
+    "wamv_4": {
+      "samples": 1183,
+      "initial_x": -45.774,
+      "initial_y": 0.219,
+      "expected_x": -45.77,
+      "expected_y": 0.22,
+      "start_error_m": 0.00412310562561551,
+      "maximum_step_m": 0.21165301793265268,
+      "steps_over_limit": 0
+    },
+    "wamv_5": {
+      "samples": 1183,
+      "initial_x": -23.08,
+      "initial_y": -39.719,
+      "expected_x": -23.08,
+      "expected_y": -39.72,
+      "start_error_m": 0.0009999999999976694,
+      "maximum_step_m": 0.2107747612974553,
+      "steps_over_limit": 0
+    },
+    "wamv_6": {
+      "samples": 1183,
+      "initial_x": 22.696,
+      "initial_y": -39.94,
+      "expected_x": 22.7,
+      "expected_y": -39.94,
+      "start_error_m": 0.003999999999997783,
+      "maximum_step_m": 0.15241062955056725,
+      "steps_over_limit": 0
+    }
+  },
+  "reasons": []
+}

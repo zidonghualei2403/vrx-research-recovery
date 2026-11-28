@@ -1,0 +1,7 @@
+run,vessel,ever_reached,entered_6m_goal_region,finally_at_goal,first_arrival_s,first_entry_6m_s,longest_residence_within_6m_s,residence_success_10s,minimum_goal_distance_m,final_goal_distance_m,path_length_m
+six_wamv_calm_csd_safe_pure_ppo_central_seed20261123_20261126_005646,wamv_1,0,1,0,nan,253.5,46.59999990463257,1,5.901,5.994,134.87170827365378
+six_wamv_calm_csd_safe_pure_ppo_central_seed20261123_20261126_005646,wamv_2,0,0,0,nan,nan,0.0,0,43.463,43.463,54.05370911727348
+six_wamv_calm_csd_safe_pure_ppo_central_seed20261123_20261126_005646,wamv_3,1,1,1,257.89999985694885,256.2999999523163,43.799999952316284,1,4.126,4.126,235.5200269130378
+six_wamv_calm_csd_safe_pure_ppo_central_seed20261123_20261126_005646,wamv_4,1,1,1,252.29999995231628,248.70000004768372,51.39999985694885,1,4.784,4.784,127.66685663831002
+six_wamv_calm_csd_safe_pure_ppo_central_seed20261123_20261126_005646,wamv_5,0,0,0,nan,nan,0.0,0,38.602,128.746,232.72033542251532
+six_wamv_calm_csd_safe_pure_ppo_central_seed20261123_20261126_005646,wamv_6,0,1,0,nan,116.79999995231628,183.29999995231628,1,5.249,5.249,127.04267752822348
