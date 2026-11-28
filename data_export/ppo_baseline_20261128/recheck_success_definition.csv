@@ -1,0 +1,7 @@
+sea_state,method,runs,all_six_entered_6m,all_six_dwelled_10s,all_six_finally_within_5m,no_pair_overlap_runs,mean_arrival_time_s_among_all_six_entered
+calm,risk_star,5,2,2,2,3,84.65
+calm,conditional_csd,5,4,4,4,4,79.4
+medium_wind_wave,risk_star,5,5,0,0,5,109.46
+medium_wind_wave,conditional_csd,5,5,0,0,5,91.56
+strong_wind_wave,risk_star,5,5,0,0,5,110.7
+strong_wind_wave,conditional_csd,5,5,0,0,5,94.1
