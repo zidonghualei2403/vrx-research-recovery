@@ -12,6 +12,7 @@
    后续补齐的强海况、14 组中等海况单独复验，以及六艇 V7 的五方法配对实验见 [2026-11-17 数据快照](data_export/vrx_completed_20261117/README.md)。
 4. 需要自行绘图：平静海况按 `data_export/calm_500_runs.csv` 的 `method` 分组计算指标；新快照的逐次轨迹见其 `manifest.csv` 和压缩的 `six_vessel_driver.csv.gz`。本仓库不提供新生成的图。
 5. 2026-11-25 至 28 日的独立纯 PPO 探索性训练、128 组 VRX 实验与六艇 Risk-Star/Conditional CSD 30 组复验见 [PPO 与六艇复验数据](data_export/ppo_baseline_20261128/README.md)。PPO 第一版批次未完成预定规模，第二版训练未通过独立验证；不要将其当作已完成的正式 PPO 对比结果。
+6. 本次科研恢复与实验过程的用户可见 Codex 消息见 [对话记录快照](data_export/codex_vrx_chat_20261128/README.md)。
 
 ## 重要边界
 
